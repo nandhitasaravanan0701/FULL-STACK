@@ -1,0 +1,119 @@
+<html>
+<head>
+    <title>Resume</title>
+</head>
+<body bgcolor="#f0f2f5" text="black">
+    <table width="800" align="center" bgcolor="white" cellpadding="20" border="0">
+        <tr>
+            <td align="center">
+                <h1><font face="Arial" color="#2c3e50" size="45">NANDITA S</font></h1>
+                <p>
+                    <font face="Verdana" size="3">
+                        <b>Email:nandita0711s@gmail.com | Phone: 9842357706<br>
+                        Location: Sivakasi
+                    </font>
+                </p>
+                <hr color="#2c3e50" size="3" width="70%">
+            </td>
+        </tr>
+    </table>
+    <table width="800" align="center" bgcolor="white" cellpadding="10" border="0">
+        <tr>
+            <td align="center">
+                <form action="#.html" style="display:inline;">
+                    <button type="submit" style="cursor:pointer; padding: 10px 20px;">PORTFOLIO</button>
+                </form>
+                
+                <form action="#.html" style="display:inline;">
+                    <button type="submit" style="cursor:pointer; padding: 10px 20px;">CERTIFICATIONS</button>
+                </form>
+
+                <form action="https://linkedin.com" target="_blank" style="display:inline;">
+                    <button type="submit" style="cursor:pointer; padding: 10px 20px;">LINKEDIN PROFILE</button>
+                </form>
+            </td>
+        </tr>
+    </table>
+    <table width="800" align="center" bgcolor="white" cellpadding="30" border="0">
+        <tr>
+            <td>
+                <h3><font face="Arial" color="navy">CAREER OBJECTIVE</font></h3>
+                <p align="justify">
+                    <font face="Verdana" size="2">
+                        Seeking an entry-level position where I can utilize my skills to help the company achieve its goals
+                    </font>
+                </p>
+                <h3><font face="Arial" color="navy">EXPERIENCE</font></h3>
+                <table width="100%" border="0">
+                    <tr>
+                        <div>
+							<strong>Data Visualization Intern</strong> | Besant Technologies<br>
+							<em>June 2024 – August 2025</em></div>
+                    </tr>
+                </table>
+                <h3><font face="Arial" color="navy">EDUCATION</font></h3>
+                <table border="1" width="100%" cellpadding="10" cellspacing="0" bordercolor="#cccccc">
+                    <tr bgcolor="">
+                        <th><font face="Arial">Degree</font></th>
+                        <th><font face="Arial">Institution</font></th>
+                        <th><font face="Arial">Year</font></th>
+                        <th><font face="Arial">GPA</font></th>
+                    </tr>
+					<tr>
+                        <td>MCA</td>
+                        <td>MEPCO SCHLENK ENGG COLLEGE</td>
+                        <td>2025-Current</td>
+                        <td>---</td>
+                    </tr>
+                    <tr>
+                        <td>B.Sc(Computer Science)</td>
+                        <td>KR COLLEGE OF ARTS AND SCIENCE</td>
+                        <td>2022-2025</td>
+                        <td>8.5</td>
+                    </tr>
+                    <tr>
+                        <td>Higher Secondary School</td>
+                        <td>JOHN BOSCO SCHOOL</td>
+                        <td>2021-2022</td>
+                        <td>84%</td>
+                    </tr>
+					<tr>
+                        <td>Secondary School</td>
+                        <td>JOHN BOSCO SCHOOL</td>
+                        <td>2019-2020</td>
+                        <td>76%</td>
+                    </tr>
+                </table>
+                <h3><font face="Arial" color="navy">TECHNICAL SKILLS</font></h3>
+                <font face="Verdana" size="2">
+                    <ol>
+                        <li><b>Languages:</b> HTML, CSS, JavaScript, Python,PHP</li>
+                        <li><b>Database:</b> MYSQL</li>
+                        <li><b>Tools:</b>VS Code</li>
+                    </ol>
+                </font>
+                <h3><font face="Arial" color="navy">RECENT PROJECTS</font></h3>
+                <blockquote>
+                    <b><font face="Verdana">E-Commerce Platform:</font></b>
+                    <p><font face="Verdana" size="2"> I built a clean, structured website for a bakery that features a digital product menu and a functional customer order form. This project focuses on using modern HTML5 to organize information clearly and ensure the site is easy for search engines and users to navigate.</font></p>
+                </blockquote>
+
+            </td>
+        </tr>
+    </table>
+    <table width="800" align="center" bgcolor="#2c3e50" cellpadding="10" border="0">
+        <tr>
+            <td align="center">
+                <font face="Arial" color="white" size="1">
+                    Declaration: I hereby declare that the information provided above is true to the best of my knowledge.
+                </font>
+				<br>
+                <font face="Arial" color="#bdc3c7" size="1">
+                    &copy; 2026 Nandita S. All Rights Reserved.
+                </font>
+            </td>
+        </tr>
+    </table>
+	<button onclick="window.print()" color="gray">Save As PDF</button>
+</body>
+</html>
